@@ -1,0 +1,5 @@
+{
+  "name": "LivWalls AI Moss Wall Visualizer",
+  "description": "An AI-powered application that allows users to upload a photo of their wall and visualize how it would look transformed with a beautiful, custom moss design. Users can select styles, customize density, color, and more to create a photorealistic preview.",
+  "requestFramePermissions": []
+}
